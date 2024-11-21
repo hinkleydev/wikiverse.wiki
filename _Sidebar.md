@@ -1,2 +1,2 @@
 asd
-- [Home](/home)
+- [Home](/hinkleydev/wikiverse/wiki/home)
